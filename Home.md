@@ -1,6 +1,10 @@
 # Welcome to the Team-Project wiki!
 
-## Technical Requirements
+## Wiki Navigation
+* [Team Wiki Homepage](https://github.com/inkosi-codes/Team-Project/wiki)
+* [Dataset Resources](https://github.com/inkosi-codes/Team-Project/wiki/Dataset-Resources)
+
+### Technical Requirements
 
 The technical requirements are as follows.
 
@@ -18,7 +22,7 @@ The technical requirements are as follows.
 
 * [ ] Create a write-up summarizing your major findings. This should include a heading for each "question" you asked of your data, and under each heading, a short description of what you found and any relevant plots.
 
-# Presentation Requirements
+### Presentation Requirements
 
 The presentation requirements for Project 1 are as follows.
 
