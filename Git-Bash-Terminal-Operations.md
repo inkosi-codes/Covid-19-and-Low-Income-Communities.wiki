@@ -1,4 +1,10 @@
-# Updating your branch with main (Terminal Operations)
+## Cloning your branch to your local machine
+1. First, Git bash to a location on your computer where you want the cloned folder to reside
+2. Then issue the following command to clone your branch:
+
+* (**git clone --branch branchname https://github.com/inkosi-codes/Covid-19-and-Low-Income-Communities.git**)
+
+## Updating your branch with main (Terminal Operations)
 1. Ensure that your local is up-to-date by first issuing a (**git pull**)
 2. Switch over to your branch with a (**git checkout [Branch Name Here]**)
 3. From your branch issue a (**git merge main**)
