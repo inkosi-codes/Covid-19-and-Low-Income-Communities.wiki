@@ -4,6 +4,14 @@
 
 * (**git clone --branch branchname https://github.com/inkosi-codes/Covid-19-and-Low-Income-Communities.git**)
 
+## Updating your branch with main (Terminal Operations)
+1. Ensure that your local is up-to-date by first issuing a (**git pull**)
+2. Switch over to your branch with a (**git checkout [Branch Name Here]**) 
+3. From your branch issue a (**git merge main**)
+4. Finally, issue a (**git push**)
+
+(_**Note**: Give it some time before checking back online for changes as it may take a bit_)
+
 ## Merging you branch up to the main
 1. Make sure you have commit all changes to your branch first
 2. Switch back to the main branch with (**git checkout main**)
@@ -12,11 +20,3 @@
 5. then push the changes (**git push origin main**)
 
 (_**Note**: In the places that have (origin) if it does not work then take it out. The origin just depends on how you entered into the bash session_)
-
-## Updating your branch with main (Terminal Operations)
-1. Ensure that your local is up-to-date by first issuing a (**git pull**)
-2. Switch over to your branch with a (**git checkout [Branch Name Here]**) 
-3. From your branch issue a (**git merge main**)
-4. Finally, issue a (**git push**)
-
-(_**Note**: Give it some time before checking back online for changes as it may take a bit_)
