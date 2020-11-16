@@ -6,6 +6,7 @@
 * [Project Board](https://github.com/inkosi-codes/Covid-19-and-Low-Income-Communities/projects/1)
 * [Dataset Resources](https://github.com/inkosi-codes/Team-Project/wiki/Dataset-Resources)
 * [Git Bash Operations](https://github.com/inkosi-codes/Covid-19-and-Low-Income-Communities/wiki/Git-Bash-Terminal-Operations)
+* [Helpful Links](https://github.com/inkosi-codes/Covid-19-and-Low-Income-Communities/wiki/Helpful-Links)
 
 ### Technical Requirements
 
